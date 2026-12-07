@@ -1,5 +1,4 @@
 # Technical Writing Portfolio — Jebarani A
-Technical Writing Portfolio
 
 Welcome to my technical writing portfolio. I specialize in translating complex engineering concepts, APIs, and cloud architectures into clear, actionable documentation for developers and enterprise users.
 
