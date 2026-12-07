@@ -25,5 +25,5 @@ Welcome to my technical writing portfolio. I specialize in translating complex e
 ---
 
 ## 📫 Contact
-* **LinkedIn:** (https://www.linkedin.com/in/jebaraniazhagiri)(#)
+* **LinkedIn:** [(https://www.linkedin.com/in/jebaraniazhagiri)](https://www.linkedin.com/in/jebaraniazhagiri/)(#)
 * **Email:**jebarani.tc@gmail.com
