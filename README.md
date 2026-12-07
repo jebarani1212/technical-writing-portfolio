@@ -1,4 +1,3 @@
-# technical-writing-portfolio
 # Technical Writing Portfolio — Jebarani A
 Technical Writing Portfolio
 
